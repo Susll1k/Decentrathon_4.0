@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* InDrive-inspired design system for vehicle inspection app 
+All colors MUST be HSL.
+*/
+
+@layer base {
+  :root {
+    --background: 0 0% 100%;
+    --foreground: 210 10% 23%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 210 10% 23%;
+
+    --popover: 0 0% 100%;
+    --popover-foreground: 210 10% 23%;
+
+    /* InDrive green theme */
+    --primary: 141 70% 42%;
+    --primary-foreground: 0 0% 100%;
+    --primary-light: 141 60% 55%;
+    --primary-dark: 141 80% 35%;
+
+    --secondary: 210 40% 96%;
+    --secondary-foreground: 210 10% 23%;
+
+    --muted: 210 40% 96%;
+    --muted-foreground: 215 16% 47%;
+
+    --accent: 141 60% 95%;
+    --accent-foreground: 141 80% 25%;
+
+    --destructive: 0 84% 60%;
+    --destructive-foreground: 0 0% 100%;
+
+    --warning: 45 93% 47%;
+    --warning-foreground: 0 0% 100%;
+
+    --success: 141 70% 42%;
+    --success-foreground: 0 0% 100%;
+
+    --border: 220 13% 91%;
+    --input: 220 13% 91%;
+    --ring: 141 70% 42%;
+
+    --radius: 0.75rem;
+
+    /* Gradients */
+    --gradient-primary: linear-gradient(135deg, hsl(var(--primary)), hsl(var(--primary-light)));
+    --gradient-subtle: linear-gradient(180deg, hsl(var(--background)), hsl(var(--accent)));
+    
+    /* Shadows */
+    --shadow-card: 0 4px 12px -4px hsl(var(--primary) / 0.1);
+    --shadow-elevated: 0 8px 24px -8px hsl(var(--primary) / 0.2);
+    
+    /* Animations */
+    --transition-smooth: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  }
+
+  .dark {
+    --background: 210 10% 8%;
+    --foreground: 210 40% 98%;
+
+    --card: 210 10% 8%;
+    --card-foreground: 210 40% 98%;
+
+    --popover: 210 10% 8%;
+    --popover-foreground: 210 40% 98%;
+
+    --primary: 141 60% 45%;
+    --primary-foreground: 210 10% 8%;
+    --primary-light: 141 50% 55%;
+    --primary-dark: 141 70% 35%;
+
+    --secondary: 210 10% 15%;
+    --secondary-foreground: 210 40% 98%;
+
+    --muted: 210 10% 15%;
+    --muted-foreground: 215 20% 65%;
+
+    --accent: 210 10% 15%;
+    --accent-foreground: 210 40% 98%;
+
+    --destructive: 0 75% 55%;
+    --destructive-foreground: 210 40% 98%;
+
+    --warning: 45 85% 55%;
+    --warning-foreground: 210 10% 8%;
+
+    --success: 141 60% 45%;
+    --success-foreground: 210 10% 8%;
+
+    --border: 210 10% 18%;
+    --input: 210 10% 18%;
+    --ring: 141 60% 45%;
+  }
+}
+
+@layer base {
+  * {
+    @apply border-border;
+  }
+
+  body {
+    @apply bg-background text-foreground;
+  }
+}
